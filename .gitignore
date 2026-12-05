@@ -3,3 +3,6 @@ dist
 .vercel/output
 .env
 .DS_Store
+.agents
+.claude
+.omo
